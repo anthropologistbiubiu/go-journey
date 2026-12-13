@@ -7,6 +7,5 @@ use (
 	./jaeger
 	./payhub
 	./prometheus
-	./telegram-bot
 	./excel2proto
 )
